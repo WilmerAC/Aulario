@@ -1,9 +1,5 @@
 # Política de Privacidade — Aulário
 
-*Rascunho. Revise, preencha os campos entre colchetes e publique num endereço
-público (por exemplo, GitHub Pages). O link é exigido pelo Google na tela de
-consentimento e pela Play Store.*
-
 **Última atualização:** 20/12/2026
 
 O Aulário é um aplicativo para professores registrarem frequência, provas,
